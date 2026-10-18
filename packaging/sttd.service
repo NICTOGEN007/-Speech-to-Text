@@ -1,0 +1,12 @@
+[Unit]
+Description=Local speech-to-text dictation daemon
+After=pipewire.service graphical-session.target
+
+[Service]
+ExecStart=@ROOT@/.venv/bin/sttd
+Restart=on-failure
+RestartSec=2
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

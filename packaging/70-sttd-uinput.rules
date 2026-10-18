@@ -1,0 +1,2 @@
+# Must sort before 73-seat-late so the uaccess tag is applied. Lets the logged-in desktop user create a virtual keyboard (used by sttd to type dictated text).
+KERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", OPTIONS+="static_node=uinput"
