@@ -23,3 +23,7 @@ uv run python scripts/replay.py tests/fixtures/jfk.flac --realtime
 ```
 
 Not done yet: benchmark script / Parakeet backend, hold-to-talk, tray icon.
+
+## License
+
+Released under the [MIT License](LICENSE).
